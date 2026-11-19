@@ -22,6 +22,12 @@ Explicitly distinguish descriptions, associations, causal inferences, constituti
 
 Verify the source exists, actually supports the attributed claim, and is being interpreted at an appropriate scope. Cite for intellectual function, not decoration. Prioritize close theoretical interlocutors and credible alternative interpretations.
 
+## Problem construction, design alignment, and explanatory yield
+
+A research problem can be explicitly stated yet remain scientifically underdeveloped if its conclusion merely restates the conceptual premises. Check what difficulty requires investigation, which alternative explanation is genuinely plausible, and what observation or argument could revise the thesis. For empirical work, justify the connection between question, analytical unit, case selection, data provenance, inferential scale, and positive contribution. Documentation, coding, tables, and chronological order support analysis but do not replace a researcher's interpretation or establish genetic/causal continuity. For theoretical work, assess conceptual distinctions and their argumentative consequences on the genre's own terms, not through an imposed empirical design.
+
+Review consecutive paragraphs as one developing argument: a return to a central proposition should change what can be explained, not merely paraphrase it. Separate observed defects, hypothetical editorial objections, and documented decisions. No rejection without a substantive report establishes its reasons, and published comparators are not infallible templates. This clause refines the existing Research Studio standard rather than introducing a competing protocol.
+
 ## Review and closure
 
 Apply a discipline-sensitive adversarial review: question, design, units, inferential validity, explanation, originality and source accuracy. Log the change, rationale, potential risks and transferable learning. Conclude when the text serves its scientific purpose; extra polishing is not inherently an improvement.
