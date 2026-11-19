@@ -28,6 +28,10 @@ A research problem can be explicitly stated yet remain scientifically underdevel
 
 Review consecutive paragraphs as one developing argument: a return to a central proposition should change what can be explained, not merely paraphrase it. Separate observed defects, hypothetical editorial objections, and documented decisions. No rejection without a substantive report establishes its reasons, and published comparators are not infallible templates. This clause refines the existing Research Studio standard rather than introducing a competing protocol.
 
+## Situated learning from effective argumentation
+
+When extracting lessons from an existing passage, identify not just its visible device (scene, counterexample, citation, authorial voice, complex sentence, section transition), but **why that choice was intellectually productive in its specific context**: the unresolved question it addressed, the alternative it made discussable, the inference it changed, and the limits of its transferability. A contrast that revises a possible explanation teaches a reasoning operation; it does not prescribe a two-case narrative structure. A source that reshapes the question asked of another teaches critical theoretical interlocution; it does not require a fixed roster of authorities. Evaluate the actual passage and its evidence, including unproductive repetition and unresolved methodological concerns. Editorial acceptance is neither necessary nor sufficient to establish this learning. This refines the existing paragraph, argument, and review criteria; it is not a composition template.
+
 ## Review and closure
 
 Apply a discipline-sensitive adversarial review: question, design, units, inferential validity, explanation, originality and source accuracy. Log the change, rationale, potential risks and transferable learning. Conclude when the text serves its scientific purpose; extra polishing is not inherently an improvement.
