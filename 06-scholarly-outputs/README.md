@@ -15,3 +15,9 @@ Jofré Barrera, C. (2022). Habilidades socioemocionales: hacia el uso de la meta
 Chapters reported as accepted or in production, papers under review, and manuscripts being prepared will be incorporated after bibliographic details and disclosure permissions have been checked. A manuscript does not acquire the status of a published contribution from its inclusion in the research archive.
 
 **Last verified:** 2026-11-02. This public list is selective, not a claim that it is an exhaustive bibliography.
+
+## Current author-reported inventory
+
+The [website's writing and research outputs](https://cristianjofrebarrera.com/about#rec-pub) provides the current selected manuscript and chapter inventory, including work in preparation and distinct editorial stages. These records are not additional publisher-verified publications. Unpublished manuscripts and private editorial correspondence remain excluded from this repository. The publisher-verified bibliography above remains unchanged.
+
+Updated 2026-12-08.
