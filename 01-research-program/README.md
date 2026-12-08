@@ -16,9 +16,9 @@ These questions are interconnected, and none is presented as an independently co
 ## Four analytical lenses
 
 - **Development, imagination, and possible futures.** Meaning-making, identity, life projects, and temporal relations.
-- **Situated judgment and agency.** Uncertainty, choices, possibilities, and conditions of action.
+- **Situated judgment and agency.** How possibilities for action, intentions and evaluative criteria acquire significance through culturally and historically situated experience, and how they may change through deliberation and decision-making.
 - **Human–AI mediation.** Interlocution, research boundaries, human interpretive authority, and evaluation of technological mediation.
-- **Methods and research systems.** Measurement, longitudinal and multilevel analysis, qualitative interpretation, computational experimentation, and provenance.
+- **Methods and research systems.** The relationship between psychological processes and the instruments, observations and analytical procedures through which they become accessible to inquiry. Applied assessment and instrument development, longitudinal and idiographic inquiry, statistical modelling, and reproducible computational workflows inform this evolving methodological perspective.
 
 ### Epistemological commitments
 
